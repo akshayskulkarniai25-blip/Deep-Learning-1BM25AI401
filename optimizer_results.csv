@@ -1,0 +1,7 @@
+Experiment,Scheduled LR,Test Accuracy
+SGD,False,82.7
+SGD,True,77.6
+Adam,False,84.3
+Adam,True,83.8
+RMSprop,False,81.9
+RMSprop,True,84.6
