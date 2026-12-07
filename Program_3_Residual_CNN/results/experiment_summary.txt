@@ -1,0 +1,41 @@
+PROGRAM 3: RESIDUAL CNN AND TRANSFER LEARNING
+================================================
+Dataset: CIFAR-10
+Training subset size: 3000
+Test subset size: 1000
+Image size used: 96 x 96
+Device: cpu
+
+Best test accuracy by model:
+                    model  best_test_accuracy
+                Plain CNN                33.6
+             Residual CNN                37.1
+Frozen Feature Extraction                60.7
+      Partial Fine Tuning                53.3
+
+Best result in this run:
+Frozen Feature Extraction - 60.70%
+
+Experiments:
+- Plain CNN compared with Residual CNN
+- Data augmentation and batch normalization
+- Pretrained MobileNetV3-Small frozen feature extraction
+- Partial fine-tuning of the last feature blocks
+- Feature map visualization
+- Grad-CAM visualization
+
+Output files:
+- model_comparison.png
+- training_accuracy.png
+- training_loss.png
+- feature_maps.png
+- gradcam.png
+- model_comparison.csv
+- training_history.csv
+- Plain_CNN_best.pth
+- Residual_CNN_best.pth
+- Frozen_Feature_Extraction_best.pth
+- Partial_Fine_Tuning_best.pth
+
+Note: Results depend on the random subset, hardware and training run.
+This program uses a subset for practical CPU training.

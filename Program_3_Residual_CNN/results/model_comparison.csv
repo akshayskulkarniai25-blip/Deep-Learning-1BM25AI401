@@ -1,0 +1,5 @@
+model,best_test_accuracy
+Plain CNN,33.6
+Residual CNN,37.1
+Frozen Feature Extraction,60.7
+Partial Fine Tuning,53.3
