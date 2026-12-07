@@ -1,0 +1,4 @@
+Model,Test Accuracy (%)
+Mean Pooling,77.50
+Multi-Kernel CNN,76.85
+Gated Multi-Kernel CNN,74.70
