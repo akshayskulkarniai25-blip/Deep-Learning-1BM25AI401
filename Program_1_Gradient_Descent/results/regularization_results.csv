@@ -1,0 +1,5 @@
+Method,Test Accuracy
+Without Regularization,84.6
+Dropout,85.0
+L2 Regularization,84.4
+Data Augmentation,84.4
