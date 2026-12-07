@@ -1,0 +1,3 @@
+Model,Parameters,Test Accuracy,Training Time (seconds)
+SimpleRNN,776450,0.61,30.229730367660522
+Stacked_BiLSTM,934146,0.76,276.9781789779663
