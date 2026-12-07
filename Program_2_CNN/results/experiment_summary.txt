@@ -1,1 +1,16 @@
+DEEP LEARNING LAB - PROGRAM 2 (IMPROVED CNN)
 
+Dataset: CIFAR-10
+Training images: 50000
+Testing images: 10000
+Epochs: 25
+Batch size: 128
+Optimizer: AdamW
+Learning rate schedule: CosineAnnealingLR
+Data augmentation: RandomCrop and RandomHorizontalFlip
+Normalization: CIFAR-10 channel mean and standard deviation
+
+Best test accuracy: 87.40%
+Final best-checkpoint test accuracy: 87.40%
+Training time: 11660.05 seconds
+Device: cpu
